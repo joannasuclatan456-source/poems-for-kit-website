@@ -1,0 +1,211 @@
+<!DOCTYPE html>\n<html lang="en" style="--site-font: Georgia,&quot;Times New Roman&quot;,serif; --paper: #f4efe6; --paper2: #ebe2d5; --ink: #342c27; --muted: #81746a; --line: #d4c7b7; --accent: #875f50;"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4efe6">
+<title>To my ever dearest, Kit</title>
+<style>
+:root{--paper:#f4efe6;--paper2:#ebe2d5;--ink:#342c27;--muted:#81746a;--line:#d4c7b7;--accent:#875f50;--white:#fbf8f2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--site-font,Georgia,"Times New Roman",serif)}
+button,input{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+.topline{height:5px;background:var(--ink)}
+header{max-width:1050px;margin:auto;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}
+.brand{font-size:13px;letter-spacing:.15em;text-transform:uppercase}
+nav{display:flex;gap:20px;font-size:13px;color:var(--muted)}
+nav a{text-decoration:none}nav a:hover{color:var(--accent)}
+main{max-width:1050px;margin:auto;padding:0 28px}
+.hero{min-height:470px;display:grid;place-items:center;text-align:center;padding:80px 16px 72px;position:relative}
+.kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent)}
+h1{font-weight:400;font-size:clamp(46px,8vw,82px);letter-spacing:-.055em;line-height:.98;margin:22px 0 18px}
+.subtitle{font-size:17px;font-style:italic;color:var(--muted);line-height:1.8;max-width:460px;margin:0 auto}
+.rule{display:flex;align-items:center;justify-content:center;gap:12px;margin:28px auto;color:var(--accent)}
+.rule:before,.rule:after{content:"";height:1px;width:48px;background:var(--line)}
+.primary{background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:13px 20px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
+.primary:hover{background:var(--accent);border-color:var(--accent)}
+.secondary{background:transparent;border:1px solid var(--line);padding:10px 14px;color:var(--ink);font-size:12px}
+.secondary:hover{border-color:var(--accent)}
+.section{padding:42px 0 58px;border-top:1px solid var(--line)}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:24px}
+.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+h2{font-size:clamp(29px,4vw,42px);font-weight:400;letter-spacing:-.035em;margin:8px 0 0}
+.small-note{font-size:13px;color:var(--muted);font-style:italic;line-height:1.6}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}
+input,select{background:var(--white);border:1px solid var(--line);border-radius:0;padding:12px;color:var(--ink);font-size:13px;min-height:42px}
+input{flex:1;min-width:190px}select{max-width:100%;min-width:175px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.poem-card{background:rgba(255,255,255,.24);border:1px solid var(--line);padding:20px;min-height:145px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .2s,border-color .2s}
+.poem-card:hover{transform:translateY(-2px);border-color:var(--accent)}
+.card-top{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:11px;letter-spacing:.08em}
+.poem-title{font-size:22px;font-weight:400;margin:20px 0 16px;line-height:1.2}
+.card-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.open-poem{border:0;background:none;color:var(--accent);padding:0;font-size:12px;text-decoration:underline;text-underline-offset:4px}
+.heart{border:0;background:none;color:var(--accent);font-size:20px;padding:0 3px}
+.heart[aria-pressed="true"]{color:#9c4c47}
+.empty{grid-column:1/-1;padding:36px;text-align:center;color:var(--muted);border:1px dashed var(--line)}
+.letter{background:var(--paper2);padding:clamp(25px,6vw,55px);text-align:center;border:1px solid var(--line);position:relative}
+.letter:before{content:"";position:absolute;inset:9px;border:1px solid rgba(135,95,80,.25);pointer-events:none}
+.letter p{font-size:17px;line-height:1.9;max-width:570px;margin:22px auto;color:#5f5147}
+footer{border-top:1px solid var(--line);text-align:center;padding:35px 16px 45px;color:var(--muted);font-size:12px;line-height:1.9}
+.modal{position:fixed;inset:0;background:rgba(36,29,25,.65);display:none;align-items:center;justify-content:center;padding:18px;z-index:10}
+.modal.show{display:flex}
+.paper-modal{background:var(--paper);border:1px solid var(--line);max-width:590px;width:100%;max-height:88vh;overflow:auto;padding:clamp(28px,6vw,55px);position:relative;box-shadow:0 18px 70px #17120f55}
+.close{position:absolute;top:14px;right:17px;border:0;background:none;font-size:25px;color:var(--muted)}
+.modal-num{font-size:11px;letter-spacing:.18em;color:var(--accent);text-transform:uppercase}
+.paper-modal h2{margin:17px 0 28px}
+.poem-body{white-space:pre-line;font-size:17px;line-height:2;color:#50443b;min-height:100px}
+.modal-actions{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:30px;padding-top:18px;border-top:1px solid var(--line)}
+.secret{display:none;margin-top:18px;font-style:italic;color:var(--accent);line-height:1.8}
+.secret.show{display:block}
+@media(max-width:720px){header{padding:20px 18px}main{padding:0 18px}nav{gap:12px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:420px}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.poem-card{min-height:125px}.brand{font-size:11px}nav{font-size:12px;gap:10px}.hero{padding-top:65px}}
+
+/* Built-in poem editor */
+.editor-panel{display:none;background:var(--paper2);border:1px solid var(--line);padding:22px;margin:20px 0}
+.editor-panel.show{display:block}
+.editor-panel h3{font-size:22px;font-weight:400;margin:0 0 14px}
+.editor-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.editor-field{display:flex;flex-direction:column;gap:6px}
+.editor-field label{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.editor-field input,.editor-field select,.editor-field textarea{width:100%;min-width:0;max-width:none;background:var(--white);border:1px solid var(--line);padding:11px;color:var(--ink)}
+.editor-field textarea{min-height:170px;resize:vertical;line-height:1.7}
+.editor-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.editor-help{font-size:12px;color:var(--muted);line-height:1.6}
+@media(max-width:600px){.editor-grid{grid-template-columns:1fr}}
+
+
+/* Full website editor */
+#siteEditBtn{border-color:var(--accent)}
+body.direct-text-edit [data-site-edit]{outline:1px dashed var(--accent);outline-offset:4px;cursor:text}
+body.direct-text-edit [data-site-edit]:focus{outline:2px solid var(--accent);background:rgba(255,255,255,.28)}
+#siteEditorPanel input[type="color"]{padding:4px;min-height:42px;height:42px}
+#siteEditorPanel input[type="text"],#siteEditorPanel select{width:100%;min-width:0;max-width:none}
+</style>
+</head>
+<body class="" style="font-family: Georgia, &quot;Times New Roman&quot;, serif;">
+<div class="topline"></div>
+<header>
+  <div class="brand" spellcheck="false">poems for kit</div>
+  <nav><a href="#collection" spellcheck="false">The poems</a><a href="#letter" spellcheck="false">A letter</a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div>
+      <div class="kicker" spellcheck="false">a little collection, made for kit</div>
+      <h1 spellcheck="false">For my ever dearest, Kit&nbsp;&nbsp;</h1>
+      <p class="subtitle" spellcheck="false">Little archive for my love.</p>
+      <div class="rule" spellcheck="false">♡</div>
+      <button class="primary" id="beginBtn" spellcheck="false">Read the collection</button>
+      <p class="small-note" style="margin-top:18px" spellcheck="false">written softly, kept close.</p>
+    </div>
+  </section>
+
+  <section class="section" id="collection">
+    <div class="section-head">
+      <div><div class="eyebrow" spellcheck="false">The collection · 01—12</div><h2 spellcheck="false">Poems for you</h2></div>
+      <div class="small-note" id="count">12 of 12 poems</div>
+    </div>
+    <p class="small-note" spellcheck="false">Take your time. You can search by title, browse your sections, or save a poem with the little heart.</p>
+    <div class="controls">
+      <input id="search" type="search" placeholder="Find a poem by title…" aria-label="Search poems">
+      <select id="chapter" aria-label="Filter by section"><option value="all">All poems</option><option value="Open">01 · Open</option></select>
+      <button class="secondary" id="favoritesBtn" aria-pressed="false" spellcheck="false">♡ Favorites</button>
+      <button class="secondary" id="randomBtn" spellcheck="false">Choose for me ↗</button>
+      
+      
+      
+      
+    </div>
+    
+    
+    <div class="grid" id="poemGrid"><article class="poem-card"><div class="card-top"><span>001</span><span></span></div><h3 class="poem-title">11:11</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>002</span><span></span></div><h3 class="poem-title">Without fear</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>003</span><span></span></div><h3 class="poem-title">If you were a season</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>004</span><span></span></div><h3 class="poem-title">Steady</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>005</span><span></span></div><h3 class="poem-title">Found you</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>006</span><span></span></div><h3 class="poem-title">Orbit</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>007</span><span></span></div><h3 class="poem-title">After midnight</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>008</span><span></span></div><h3 class="poem-title">A touch I've never know</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>009</span><span></span></div><h3 class="poem-title">Panata</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>010</span><span></span></div><h3 class="poem-title">Life with you</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>011</span><span></span></div><h3 class="poem-title">Kind of random</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article><article class="poem-card"><div class="card-top"><span>012</span><span></span></div><h3 class="poem-title">...</h3><div class="card-bottom"><button class="open-poem">Read poem ↗</button><button class="heart" aria-pressed="false" aria-label="Save favorite">♡</button></div></article></div>
+  </section>
+
+  <section class="section" id="letter">
+    <div class="eyebrow" style="text-align:center" spellcheck="false">For your eyes only</div>
+    <h2 style="text-align:center;margin-bottom:24px" spellcheck="false">NOTE</h2>
+    <div class="letter">
+      <div class="kicker" spellcheck="false">My ever dearest, kit.</div>
+      <p spellcheck="false">So ayun, eto yung matagal kong pinagkaka abalahan and yung ayaw kong ipakita sa'yo. HAHAHAHAHAHAHAHAHA pasensya ka na naprank ka pa. I hope naintindihan mo yung last poem kasi ayun, basta yun. HAHAHAHAHAHAHAHA kung hindi mo naintindihan ay jusko ka talaga.</p>
+      <p spellcheck="false">Mahal na mahal kita palagi and I hope na nagustuhan mo yung poems and yung site. I hope din na napangiti ka neto and ayun, thank you for always being here with me and super duper na naappreciate ko lahat ng ginagawa mo for me. Especially the things na sinasabi mo sa'kin. Mahal na mahal kita, palagi.</p>
+      <p style="font-style:italic" spellcheck="false">- Jo</p>
+      <button class="secondary" id="secretBtn" spellcheck="false">Keep this close ♡</button>
+      <div class="secret show" id="secretText" spellcheck="false">Only for Kit</div>
+    </div>
+  </section>
+</main>
+<footer>
+  <div style="font-family:Georgia,serif;font-size:22px;color:var(--ink);font-style:italic" spellcheck="false">for Kit, with love.</div>
+  <div spellcheck="false">Twelve poems. One letter. All for you.</div>
+  <div style="margin-top:12px" spellcheck="false">A little collection · made with care</div>
+</footer>
+
+<div class="modal" id="poemModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <article class="paper-modal">
+    <button class="close" id="closeModal" aria-label="Close poem">×</button>
+    <div class="modal-num" id="modalNum">001</div>
+    <h2 id="modalTitle">Steady</h2>
+    <div class="poem-body" id="modalBody">I'm not afraid to fight with you,
+because I know we won't give up easily.
+At the end of the day,
+we'll find a way to make things right.
+
+And the storm of emotions
+will slowly fade away,
+turning into a gentle rain
+as we learn to understand each other.
+
+I don't expect us to be perfect,
+I just hope we'll always find
+our way back to each other.</div>
+    <div class="modal-actions">
+      <button class="secondary" id="modalFavorite" aria-pressed="false">♡ Save poem</button>
+      <button class="secondary" id="nextBtn">Next poem →</button>
+    </div>
+  </article>
+</div>
+
+
+<script>
+  const DATA={"poems":[{"n":1,"title":"11:11","chapter":"","body":"I never planned to fall for you,\nbut somehow, my heart chose you.\nA soft heart, full of hope and dreams,\nwho still believes in 11:11.\n\nYou're the kindest soul I've ever met,\nsomeone I know I won't forget.\nYou always put others before yourself,\nso let me put you first instead.\n\nI never thought I'd fall this way,\nbut loving you is my favorite mistake.\nBecause falling for my best friend\nis the best thing that ever happened.\n\n\n\n"},{"n":2,"title":"Without fear","chapter":"","body":"You stepped into my world without fear,\nand made the walls around me disappear.\nYou saw my flaws and chose to stay,\nloving the parts I kept hidden away.\n\nYou taught me to see what I couldn't before,\nand showed me there's nothing to fear anymore.\nAnd for all the love you quietly give,\nI'm grateful you're here,\nand that I get to love and live\nin a world where you exist.\n\n\n"},{"n":3,"title":"If you were a season","chapter":"","body":"If you were a season,\nI think you'd be summer,\nFor you make me feel safe and sound\nIn the warmth of your love,\nA warmth impossible to forget.\n\nBut sometimes, you're spring.\nYou make everything bloom again,\nEven the parts of me I thought were long gone.\nYou bring light to places I thought had gone dark.\n\nAnd when you're autumn,\nI learn that change doesn't always have to be bad.\nEven the falling leaves remind me\nThat not everything that falls is meant to be lost.\n\n\n\n\nMaybe you're winter,\nQuiet at times, yet loud in your own way.\nStill, you're a gentle winter,\nA comforting kind of cold,\nThe kind that makes me want to hold you a little longer.\n\nBut if I could name a season for you, my love,\nI'd call it home.\nFor no matter what the seasons bring,\nYou are where my heart always wants to go."},{"n":4,"title":"Steady","chapter":"","body":"I'm not afraid to fight with you,\nbecause I know we won't give up easily.\nAt the end of the day,\nwe'll find a way to make things right.\n\nAnd the storm of emotions\nwill slowly fade away,\nturning into a gentle rain\nas we learn to understand each other.\n\nI don't expect us to be perfect,\nI just hope we'll always find\nour way back to each other.\n\n\n"},{"n":5,"title":"Found you","chapter":"","body":"\nIn a world full of people,\nI'd still look for you in a crowd.\nI'd want to find you everywhere,\nand have you always by my side.\n\nI want to grow old with you,\nto build a home and have a family.\nTo have kids, pets, and a life\nthat we both dreamed of.\n\nAnd when they ask me who I want,\nI'd simply say, \"I do.\"\n\nBecause out of all the people in this world,\nI'm glad I found you.\n\n\n\n\n"},{"n":6,"title":"Orbit","chapter":"","body":"I was lost deep in your orbit,\nYou really caught me, huh?\nStill trying to play it cool,\neven when you make my heart feel things.\n\nEvery time you call me\n\"mahal ko\" or \"baby ko,\"\nyou put the biggest smile on my face.\n\nIt's like a magnetic pull,\neven when I try to get away,\nI always find myself\ncoming back to you.\n\n\n"},{"n":7,"title":"After midnight","chapter":"","body":"Long before we ever spoke,\nbefore you came courting,\nyou were already living\ninside my midnight thoughts.\n\nI'd imagine your lips against mine,\nyour hands wandering over my skin,\nand your body pressed close to mine.\n\nI'd touch myself to the thought of you,\nwondering what it would feel like\nto have you instead of my fantasies.\n\nFunny how I was already craving you\nbefore I even knew\nyou would become someone I could love.\n\n\n\n"},{"n":8,"title":"A touch I've never know","chapter":"","body":"You're the reason my thoughts wander at night,\nimagining your arms holding me tight.\nWondering how your touch would feel,\nif only these dreams could become real.\n\nI want your hands to hold me close,\nto feel your warmth the way I long for most.\nI wonder what it would be like\nto have you near me in the quiet of the night.\n\nSometimes I wish you could see\nhow much I crave your closeness to me.\nIf only you knew what's on my mind,\nand all the ways I dream of you at night.\n\n\n\n"},{"n":9,"title":"Panata","chapter":"","body":"Gaya ni Orpheus, tatahakin ko ang kailaliman ng mundo, kahit kaluluwa ko pa ang maging kapalit.\n\nGaya ni Eros, mamahalin kita kahit ang kalangitan ay tumutol.\n\nGaya ni Poseidon, tatawirin ko ang karagatan, kahit hindi ko alam kung saan ako dadalhin ng mga alon.\n\nGaya ni Clytie, kahit hindi mo ako lingunin, patuloy akong titingala sa iyong liwanag.\n\nGaya ni Selene, sasamahan kita sa bawat gabing hindi ka makatulog.\n\nSapagkat sa dami ng mundong maaari kong puntahan, ikaw lamang ang nais kong matagpuan.\n\n\n"},{"n":10,"title":"Life with you","chapter":"","body":"I want to build a home with you,\nWhere love lives in every room.\nI want to dance with you in the kitchen,\nAnd hold you close beneath the moon.\n\nI want to kiss you goodnight,\nAnd watch you fall asleep in my arms.\nI want little footsteps filling our home,\nAnd children who carry both our hearts.\n\nI don't just want moments with you, my love,\nI want the ordinary and the new.\nNot just a day, not just a lifetime,\nBut a whole life built with you.\n\n\n\n"},{"n":11,"title":"Kind of random","chapter":"","body":"She's the most random person I've ever met,\nSomeone I know I won't easily forget.\nShe's selfless, full of life, and full of energy,\nThe kind of person who makes everything feel easy.\n\nWhenever I talk to her, I feel safe,\nLike I can be myself without being afraid.\nI don't have to hide my laughter,\nMy eyes, or the feminine side of me.\n\nI can just be who I am around her,\nWithout thinking too much or holding back.\nShe's random in the sweetest way,\nAnd honestly, that's one of the reasons I love her.\n\n\n\n"},{"n":12,"title":"...","chapter":"","body":"This the last poem here and I hope you read it carefully. Yung title is makikita mo sa mismong poem.\n\n\nI've thought about it\nmore times than you know.\nAnd if you're still asking,\nthen my answer is yes.\n\nYes to you,\nyes to us,\nat yes sa lahat ng bagay\nna haharapin natin together.\n\nI want to grow with you,\nmake memories with you,\nand share even the simplest things in life.\n\nAyoko nang isipin\nkung ano kaya tayo.\nI want us to finally be official,\nto finally call each other ours.\n\nSo, if you're asking\nif I want to be yours,\nthen yes, my love,\nI do.\n\n\n"}],"chapters":[{"name":"Open","start":0,"end":-1}]};
+  const poems=DATA.poems, chapters=DATA.chapters;
+  const grid=document.getElementById('poemGrid'), search=document.getElementById('search'), chapterSelect=document.getElementById('chapter'), favBtn=document.getElementById('favoritesBtn');
+  let favorites=new Set(), onlyFavorites=false, current=1;
+  const FAV_KEY='poems-for-you-kit-favorites-v1';
+  try{favorites=new Set(JSON.parse(localStorage.getItem(FAV_KEY)||'[]'));}catch(e){}
+  chapters.forEach((c,i)=>{const o=document.createElement('option');o.value=c.name;o.textContent=String(i+1).padStart(2,'0')+' · '+c.name;chapterSelect.appendChild(o)});
+  function render(){
+    const q=search.value.toLowerCase().trim(), ch=chapterSelect.value;
+    const visible=poems.filter(p=>(ch==='all'||p.chapter===ch)&&(!onlyFavorites||favorites.has(p.n))&&(p.title.toLowerCase().includes(q)||(p.chapter||"").toLowerCase().includes(q)));
+    grid.innerHTML='';document.getElementById('count').textContent=visible.length+' of '+poems.length+' poems';
+    if(!visible.length){grid.innerHTML='<div class="empty">No poems found here yet. Try another search or section.</div>';return;}
+    visible.forEach(p=>{
+      const card=document.createElement('article');card.className='poem-card';
+      const top=document.createElement('div');top.className='card-top';
+      const number=document.createElement('span');number.textContent=String(p.n).padStart(3,'0');
+      const ch=document.createElement('span');ch.textContent=p.chapter;top.append(number,ch);
+      const title=document.createElement('h3');title.className='poem-title';title.textContent=p.title;
+      const bottom=document.createElement('div');bottom.className='card-bottom';
+      const open=document.createElement('button');open.className='open-poem';open.textContent='Read poem ↗';open.onclick=()=>openPoem(p.n);
+      const heart=document.createElement('button');heart.className='heart';heart.textContent=favorites.has(p.n)?'♥':'♡';heart.setAttribute('aria-pressed',favorites.has(p.n));heart.setAttribute('aria-label',favorites.has(p.n)?'Remove favorite':'Save favorite');heart.onclick=()=>toggleFavorite(p.n);
+      bottom.append(open,heart);card.append(top,title,bottom);grid.append(card);
+    });
+  }
+  function toggleFavorite(n){favorites.has(n)?favorites.delete(n):favorites.add(n);try{localStorage.setItem(FAV_KEY,JSON.stringify([...favorites]));}catch(e){}render();if(current===n)updateModalFavorite();}
+  function updateModalFavorite(){const b=document.getElementById('modalFavorite');b.textContent=favorites.has(current)?'♥ Saved':'♡ Save poem';b.setAttribute('aria-pressed',favorites.has(current));}
+  function openPoem(n){current=n;const p=poems[n-1];document.getElementById('modalNum').textContent=String(n).padStart(3,'0')+' · '+p.chapter;document.getElementById('modalTitle').textContent=p.title;document.getElementById('modalBody').textContent=p.body;updateModalFavorite();document.getElementById('poemModal').classList.add('show');document.body.style.overflow='hidden';document.getElementById('closeModal').focus();}
+  function closePoem(){document.getElementById('poemModal').classList.remove('show');document.body.style.overflow='';}
+  search.addEventListener('input',render);chapterSelect.addEventListener('change',render);
+  favBtn.onclick=()=>{onlyFavorites=!onlyFavorites;favBtn.setAttribute('aria-pressed',onlyFavorites);favBtn.textContent=onlyFavorites?'♥ Favorites only':'♡ Favorites';render();};
+  document.getElementById('beginBtn').onclick=()=>document.getElementById('collection').scrollIntoView({behavior:'smooth'});
+  document.getElementById('randomBtn').onclick=()=>{const pool=poems.filter(p=>(!onlyFavorites||favorites.has(p.n))&&(chapterSelect.value==='all'||p.chapter===chapterSelect.value));if(pool.length)openPoem(pool[Math.floor(Math.random()*pool.length)].n);else{onlyFavorites=false;favBtn.textContent='♡ Favorites';favBtn.setAttribute('aria-pressed','false');render();}};
+  document.getElementById('closeModal').onclick=closePoem;
+  document.getElementById('poemModal').addEventListener('click',e=>{if(e.target.id==='poemModal')closePoem();});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closePoem();});
+  document.getElementById('modalFavorite').onclick=()=>toggleFavorite(current);
+  document.getElementById('nextBtn').onclick=()=>openPoem(current===poems.length?1:current+1);
+  document.getElementById('secretBtn').onclick=()=>{const el=document.getElementById('secretText');el.classList.toggle('show');document.getElementById('secretBtn').textContent=el.classList.contains('show')?'Keep this close ♡':'There’s one more thing…';};
+  render();
+  </script></body></html>
